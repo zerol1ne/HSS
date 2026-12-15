@@ -29,12 +29,13 @@ class ArticleResponse(BaseModel):
     title: str
     content: str
 
-        
-class PetsResponse(BaseModel):
-    name:str
-    id:str
-                   
 
-class Pets(BaseModel):
-    id: str
+class PetCreate(BaseModel):
     name: str
+    species: str
+
+
+class PetResponse(BaseModel):
+    id: int
+    name: str
+    species: str
