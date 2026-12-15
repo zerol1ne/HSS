@@ -1,2 +1,0 @@
-# HSS
-samgtu
